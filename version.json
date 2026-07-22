@@ -1,11 +1,12 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "name": "Atelio Cost Tracker",
   "description": "Offline craft cost tracker and manager",
   "releaseDate": "2026-07-12",
   "changelog": [
-    "1.0.2",
-    "\t-design fix"
+    "1.1.0",
+    "\t-design fix",
+    "\t-language fix"
   ],
-  "downloadUrl": "https://github.com/lamri-ala/atelio.exe/releases/download/v1.0.2/Atelio.Setup.1.0.2.exe"
+  "downloadUrl": "https://github.com/lamri-ala/atelio.exe/releases/download/v1.1.0/Atelio.Setup.1.1.0.exe"
 }
